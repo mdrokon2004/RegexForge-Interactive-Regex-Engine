@@ -15,6 +15,10 @@ Experience RegexForge live in your browser:
 
 ---
 
+![RegexForge workspace](docs/screenshot.png)
+
+---
+
 ## 📌 Project Information
 
 - **Course:** CSE314 — Compiler Design Lab
@@ -25,8 +29,8 @@ Experience RegexForge live in your browser:
 
 ### 👥 Team Members
 
-1. **MD Rokonuzzaman** — ID: `242-15-550` *(Lead)*
-2. **Abdullah Hell Kafi** — ID: `242-15-387`
+1. **MD Rokonuzzaman** *(Lead)*
+2. **Abdullah Hell Kafi**
 
 ---
 
@@ -131,7 +135,8 @@ RegexForge/
 
 1. **Clone & Navigate:**
    ```bash
-   cd RegexForge
+   git clone https://github.com/mdrokon2004/RegexForge-Interactive-Regex-Engine.git
+   cd RegexForge-Interactive-Regex-Engine
    ```
 
 2. **Install Dependencies:**
